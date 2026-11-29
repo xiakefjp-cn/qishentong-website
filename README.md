@@ -15,7 +15,7 @@ npm run serve
 
 ## 更新产品体验
 
-在契审通项目的 `web` 目录运行 `npm run build:experience`。回到本仓库，通过下列命令将样例体验构建产物复制到展示站：
+在契审通项目的 `web` 目录运行 `npm run build:experience`。回到本仓库，将免费合同检查的构建产物复制到展示站：
 
 ```powershell
 npm run stage:experience -- ../contract-review-platform/web/dist-experience
@@ -27,7 +27,7 @@ npm run build
 ## 目录
 
 - `src/`：网站源文件
-- `src/experience/`：从契审通项目导出的静态样例体验
+- `src/experience/`：从契审通项目导出的免费合同检查，可在浏览器中读取 DOCX 或 TXT
 - `dist/`：构建产物
 - `docs/research/`：页面拓扑、行为说明与组件规格
 

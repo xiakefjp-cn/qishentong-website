@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#fbfaf7">
-  <meta name="description" content="用样例合同体验契审通的风险核验与人工复核。">
-  <title>契审通 · 产品体验</title>
-  <script type="module" crossorigin src="./assets/index-D4V6Jb3b.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dt4FWNr9.css">
+  <meta name="description" content="在浏览器内检查你自己的 DOCX 或 TXT 合同，查看基础提示与原文位置。">
+  <title>契审通 · 免费合同检查</title>
+  <script type="module" crossorigin src="./assets/index-CgML9jC5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Kuq2H6dG.css">
 </head>
 <body class="experience">
   <header class="experience-header">
@@ -17,31 +17,42 @@
   <main class="experience-main">
     <section class="experience-intro" aria-labelledby="experience-title">
       <div>
-        <h1 id="experience-title">合同审核工作台</h1>
-        <p>使用样例合同体验风险定位和人工复核。审查结果由演示预设。</p>
+        <h1 id="experience-title">免费合同检查</h1>
+        <p>选择自己的合同，查看常见条款、含糊的付款时限和未填写内容。文件在浏览器内处理。</p>
       </div>
-      <button class="btn primary" id="start-review" type="button" aria-controls="sample-results">审查样例合同 <span aria-hidden="true">→</span></button>
+      <button class="btn primary" id="start-review" type="button" aria-controls="free-results" disabled>开始检查 <span aria-hidden="true">→</span></button>
     </section>
     <div class="experience-grid">
-      <section class="card experience-document" aria-labelledby="sample-title">
+      <section class="card experience-document" aria-labelledby="document-title">
         <div class="experience-document-heading">
-          <h2 id="sample-title">软件实施服务合同</h2>
-          <span class="badge neutral">样例合同</span>
+          <h2 id="document-title">合同文件</h2>
+          <button class="btn ghost small" id="clear-contract" type="button" hidden>清除文件</button>
         </div>
-        <p class="experience-document-meta">采购方与服务方 · 草案 V1</p>
-        <div id="sample-clauses"></div>
+        <label class="experience-file-label" for="contract-file">上传合同</label>
+        <input class="experience-file" id="contract-file" type="file" accept=".docx,.txt" aria-describedby="contract-format">
+        <p class="experience-document-meta" id="contract-format">DOCX 或 TXT，单文件不超过 5 MB。</p>
+        <p class="experience-file-name" id="contract-name" hidden></p>
+        <p id="review-status" class="experience-status" role="status" aria-live="polite"></p>
+        <div id="contract-paragraphs"></div>
       </section>
-      <section class="card experience-results" id="sample-results" aria-labelledby="results-title">
+      <section class="card experience-results" id="free-results" aria-labelledby="results-title">
         <div class="experience-results-heading">
-          <h2 id="results-title">审核结果</h2>
+          <h2 id="results-title">基础检查结果</h2>
           <span class="badge neutral" id="review-count" hidden></span>
         </div>
         <div id="review-body">
-          <p class="experience-placeholder">开始审查后，可点击风险项查看对应原文、修改建议和处理状态。</p>
+          <p class="experience-placeholder">上传合同后，点击「开始检查」。命中具体文字的提示可跳到原文段落。</p>
         </div>
       </section>
     </div>
-    <p id="review-status" class="experience-status" role="status" aria-live="polite"></p>
+    <section class="card experience-enterprise" aria-labelledby="enterprise-title">
+      <h2 id="enterprise-title">企业版能力</h2>
+      <p>深度 AI 审核、企业规则与知识库、多人审批，以及从正式审核结果导出 Word 修订稿。</p>
+    </section>
+    <details class="experience-licenses">
+      <summary>第三方许可</summary>
+      <pre id="experience-license"></pre>
+    </details>
   </main>
 </body>
 </html>
