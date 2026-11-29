@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "check": "node --check src/script.js && node --check build.mjs && node --check serve.mjs",
+    "check": "node --check src/script.js && node --check build.mjs && node --check serve.mjs && node --check stage-experience.mjs",
+    "stage:experience": "node stage-experience.mjs",
     "serve": "node serve.mjs"
   }
 }

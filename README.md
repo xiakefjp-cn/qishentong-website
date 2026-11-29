@@ -13,9 +13,21 @@ npm run serve
 
 然后打开 `http://127.0.0.1:4173/`。
 
+## 更新产品体验
+
+在契审通项目的 `web` 目录运行 `npm run build:experience`。回到本仓库，通过下列命令将样例体验构建产物复制到展示站：
+
+```powershell
+npm run stage:experience -- ../contract-review-platform/web/dist-experience
+npm run build
+```
+
+将 `src/experience/` 中更新后的文件与展示站改动一并提交。GitHub Pages 会将体验页和展示站一起发布。
+
 ## 目录
 
 - `src/`：网站源文件
+- `src/experience/`：从契审通项目导出的静态样例体验
 - `dist/`：构建产物
 - `docs/research/`：页面拓扑、行为说明与组件规格
 

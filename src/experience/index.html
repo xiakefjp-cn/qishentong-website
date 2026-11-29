@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta name="description" content="用样例合同体验契审通的风险核验与人工复核。">
+  <title>契审通 · 产品体验</title>
+  <script type="module" crossorigin src="./assets/index-D4V6Jb3b.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dt4FWNr9.css">
+</head>
+<body class="experience">
+  <header class="experience-header">
+    <a class="brand" href="../"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><span><b>契审通</b><small>QISHENTONG</small></span></a>
+    <a class="btn ghost" href="../"><span aria-hidden="true">←</span> 返回</a>
+  </header>
+  <main class="experience-main">
+    <section class="experience-intro" aria-labelledby="experience-title">
+      <div>
+        <h1 id="experience-title">合同审核工作台</h1>
+        <p>使用样例合同体验风险定位和人工复核。审查结果由演示预设。</p>
+      </div>
+      <button class="btn primary" id="start-review" type="button" aria-controls="sample-results">审查样例合同 <span aria-hidden="true">→</span></button>
+    </section>
+    <div class="experience-grid">
+      <section class="card experience-document" aria-labelledby="sample-title">
+        <div class="experience-document-heading">
+          <h2 id="sample-title">软件实施服务合同</h2>
+          <span class="badge neutral">样例合同</span>
+        </div>
+        <p class="experience-document-meta">采购方与服务方 · 草案 V1</p>
+        <div id="sample-clauses"></div>
+      </section>
+      <section class="card experience-results" id="sample-results" aria-labelledby="results-title">
+        <div class="experience-results-heading">
+          <h2 id="results-title">审核结果</h2>
+          <span class="badge neutral" id="review-count" hidden></span>
+        </div>
+        <div id="review-body">
+          <p class="experience-placeholder">开始审查后，可点击风险项查看对应原文、修改建议和处理状态。</p>
+        </div>
+      </section>
+    </div>
+    <p id="review-status" class="experience-status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

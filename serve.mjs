@@ -8,7 +8,7 @@ const mime = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=u
 
 createServer(async (request, response) => {
   const pathname = new URL(request.url, `http://${request.headers.host}`).pathname;
-  const relative = pathname === "/" ? "index.html" : pathname.slice(1);
+  const relative = pathname.endsWith("/") ? `${pathname.slice(1)}index.html` : pathname.slice(1);
   const target = normalize(join(root, relative));
   if (!target.startsWith(root)) {
     response.writeHead(403).end("Forbidden");
